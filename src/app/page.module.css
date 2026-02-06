@@ -1,0 +1,283 @@
+@keyframes pulseGlow {
+  0% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.65;
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 64px 32px 96px;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: var(--text-primary);
+}
+
+.hero {
+  background: linear-gradient(135deg, rgba(35, 63, 173, 0.3), rgba(10, 15, 38, 0.9));
+  border: 1px solid rgba(94, 124, 255, 0.25);
+  border-radius: 24px;
+  padding: 40px 36px;
+  box-shadow: 0 24px 48px rgba(6, 15, 49, 0.45);
+  backdrop-filter: blur(12px);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(94, 124, 255, 0.15);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+.hero h1 {
+  margin-top: 16px;
+  font-size: clamp(2.2rem, 4vw, 3.1rem);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 16px;
+  max-width: 720px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.statCard {
+  background: rgba(12, 19, 47, 0.85);
+  border: 1px solid rgba(94, 124, 255, 0.2);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.statValue {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.daySection {
+  background: rgba(10, 15, 30, 0.92);
+  border: 1px solid rgba(47, 62, 128, 0.35);
+  border-radius: 22px;
+  padding: 32px 30px;
+  box-shadow: 0 16px 40px rgba(4, 9, 28, 0.55);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dayHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dayHeader h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.dayMeta {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.dayNote {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  border-left: 3px solid rgba(94, 124, 255, 0.6);
+  padding-left: 12px;
+}
+
+.predictionList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.predictionItem {
+  margin: 0;
+}
+
+.predictionCard {
+  background: linear-gradient(145deg, rgba(24, 31, 69, 0.9), rgba(10, 14, 35, 0.95));
+  border: 1px solid rgba(94, 124, 255, 0.25);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.matchLabel {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.leagueLabel {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.confidenceBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.confidenceValue {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.confidenceLabel {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.kickoff {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.predictionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.predictionLine {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.reasonBlock {
+  background: rgba(7, 12, 30, 0.8);
+  border: 1px solid rgba(47, 62, 128, 0.35);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reasonTitle {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.reasonList {
+  list-style: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.factorsBlock {
+  border-left: 3px solid rgba(94, 124, 255, 0.5);
+  padding-left: 14px;
+}
+
+.factorsTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.factorsList {
+  list-style: disc;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (max-width: 900px) {
+  .main {
+    padding: 48px 20px 72px;
+  }
+
+  .statsRow {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .confidenceBlock {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .daySection {
+    padding: 24px 20px;
+  }
+
+  .predictionCard {
+    padding: 18px;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .confidenceBlock {
+    align-items: flex-start;
+  }
+}
+
